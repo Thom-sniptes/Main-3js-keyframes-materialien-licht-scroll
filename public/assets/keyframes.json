@@ -1,0 +1,373 @@
+{
+  "hero": {
+    "desktop": {
+      "easing": "easeInOutSine",
+      "camera": {
+        "position": [
+          0,
+          0.15,
+          5.4
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 41,
+        "easing": "inherit"
+      }
+    },
+    "tablet": {
+      "easing": "easeInOutSine",
+      "camera": {
+        "position": [
+          0,
+          0.15,
+          7.1000000000000005
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 41,
+        "easing": "inherit"
+      }
+    },
+    "mobile": {
+      "easing": "easeInOutSine",
+      "camera": {
+        "position": [
+          0,
+          0.15,
+          11.2
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 41,
+        "easing": "inherit"
+      }
+    }
+  },
+  "portfolio": {
+    "desktop": {
+      "easing": "easeInOutSine",
+      "camera": {
+        "position": [
+          0.3,
+          0.2,
+          5
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 41,
+        "easing": "inherit"
+      }
+    },
+    "tablet": {
+      "easing": "easeInOutSine",
+      "camera": {
+        "position": [
+          0.3,
+          0.2,
+          6.7
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 41,
+        "easing": "inherit"
+      }
+    },
+    "mobile": {
+      "easing": "easeInOutSine",
+      "camera": {
+        "position": [
+          0.12,
+          0.2,
+          10.8
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 41,
+        "easing": "inherit"
+      }
+    }
+  },
+  "section3": {
+    "desktop": {
+      "easing": "easeInOutSine",
+      "camera": {
+        "position": [
+          0.6,
+          0.55,
+          5.2
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 41,
+        "easing": "inherit"
+      }
+    },
+    "tablet": {
+      "easing": "easeInOutSine",
+      "camera": {
+        "position": [
+          0.6,
+          0.55,
+          6.9
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 41,
+        "easing": "inherit"
+      }
+    },
+    "mobile": {
+      "easing": "easeInOutSine",
+      "camera": {
+        "position": [
+          0.24,
+          0.55,
+          11
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 41,
+        "easing": "inherit"
+      }
+    }
+  },
+  "section4": {
+    "desktop": {
+      "easing": "easeInOutSine",
+      "camera": {
+        "position": [
+          0,
+          0.35,
+          5.5
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 41,
+        "easing": "inherit"
+      }
+    },
+    "tablet": {
+      "easing": "easeInOutSine",
+      "camera": {
+        "position": [
+          0,
+          0.35,
+          7.2
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 41,
+        "easing": "inherit"
+      }
+    },
+    "mobile": {
+      "easing": "easeInOutSine",
+      "camera": {
+        "position": [
+          0,
+          0.35,
+          11.3
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 41,
+        "easing": "inherit"
+      }
+    }
+  },
+  "section5": {
+    "desktop": {
+      "easing": "easeInOutSine",
+      "camera": {
+        "position": [
+          -0.4,
+          0.15,
+          5.1
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 41,
+        "easing": "inherit"
+      }
+    },
+    "tablet": {
+      "easing": "easeInOutSine",
+      "camera": {
+        "position": [
+          -0.4,
+          0.15,
+          6.8
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 41,
+        "easing": "inherit"
+      }
+    },
+    "mobile": {
+      "easing": "easeInOutSine",
+      "camera": {
+        "position": [
+          -0.16000000000000003,
+          0.15,
+          10.899999999999999
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 41,
+        "easing": "inherit"
+      }
+    }
+  },
+  "section6": {
+    "desktop": {
+      "easing": "easeInOutSine",
+      "camera": {
+        "position": [
+          -0.2,
+          0.5,
+          5.4
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 41,
+        "easing": "inherit"
+      }
+    },
+    "tablet": {
+      "easing": "easeInOutSine",
+      "camera": {
+        "position": [
+          -0.2,
+          0.5,
+          7.1000000000000005
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 41,
+        "easing": "inherit"
+      }
+    },
+    "mobile": {
+      "easing": "easeInOutSine",
+      "camera": {
+        "position": [
+          -0.08000000000000002,
+          0.5,
+          11.2
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 41,
+        "easing": "inherit"
+      }
+    }
+  },
+  "section7": {
+    "desktop": {
+      "easing": "easeInOutSine",
+      "camera": {
+        "position": [
+          0,
+          0.15,
+          5.4
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 41,
+        "easing": "inherit"
+      }
+    },
+    "tablet": {
+      "easing": "easeInOutSine",
+      "camera": {
+        "position": [
+          0,
+          0.15,
+          7.1000000000000005
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 41,
+        "easing": "inherit"
+      }
+    },
+    "mobile": {
+      "easing": "easeInOutSine",
+      "camera": {
+        "position": [
+          0,
+          0.15,
+          11.2
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "fov": 41,
+        "easing": "inherit"
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "sceneTransform": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1
+  },
+  "ground": {
+    "enabled": true,
+    "position": [
+      0,
+      -1.65,
+      0
+    ],
+    "size": 30,
+    "opacity": 0.65,
+    "color": "#000000",
+    "followScene": false
+  },
+  "shadows": {
+    "enabled": true,
+    "resolution": 1024,
+    "intensity": 0.65,
+    "radius": 2.5,
+    "bias": -0.00015,
+    "normalBias": 0.012,
+    "range": 2.5
+  },
+  "studio": {
+    "enabled": true,
+    "backgroundColor": "#777674",
+    "exposure": 1.05,
+    "key": {
+      "color": "#fffaf6",
+      "intensity": 1.2,
+      "position": [
+        -4,
+        6,
+        5
+      ]
+    },
+    "fill": {
+      "color": "#ffffff",
+      "intensity": 0.45,
+      "position": [
+        4,
+        1,
+        -2
+      ]
+    },
+    "softboxes": [
+      {
+        "enabled": true,
+        "color": "#ffffff",
+        "width": 6,
+        "height": 6,
+        "intensity": 2.2,
+        "position": [
+          -5,
+          5,
+          4
+        ]
+      },
+      {
+        "enabled": true,
+        "color": "#ffffff",
+        "width": 3,
+        "height": 6,
+        "intensity": 1.4,
+        "position": [
+          5,
+          2,
+          2
+        ]
+      },
+      {
+        "enabled": true,
+        "color": "#fffaf5",
+        "width": 6,
+        "height": 3.5,
+        "intensity": 1.9,
+        "position": [
+          0,
+          6,
+          -4
+        ]
+      }
+    ]
+  }
+}

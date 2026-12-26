@@ -1,0 +1,50 @@
+{
+  "rot": {
+    "color": "#b6202e",
+    "metalness": 0.06,
+    "roughness": 0.28,
+    "envMapIntensity": 1.2,
+    "aoMapIntensity": 1.65,
+    "clearcoat": 0.8,
+    "clearcoatRoughness": 0.15,
+    "ior": 1.5,
+    "specularIntensity": 1,
+    "rotationY": 0,
+    "surfaceColorMap": "../textures/rot_sf.webp",
+    "aoMap": "../textures/rot_sf.webp"
+  },
+  "weiss": {
+    "color": "#f0ede7",
+    "metalness": 0.04,
+    "roughness": 0.32,
+    "envMapIntensity": 1,
+    "aoMapIntensity": 0.65,
+    "clearcoat": 0.5,
+    "clearcoatRoughness": 0.22,
+    "ior": 1.5,
+    "specularIntensity": 1,
+    "rotationY": 0,
+    "surfaceColorMap": "../textures/weiss_sf.webp",
+    "aoMap": "../textures/weiss_sf.webp"
+  },
+
+  "gold": {
+    "color": "#d9b795",
+    "metalness": 1.0,
+    "roughness": 0.22,
+    "envMapIntensity": 0.55,
+    "aoMapIntensity": 0.0,
+    "clearcoat": 0.0,
+    "clearcoatRoughness": 0.0,
+    "ior": 1.5,
+    "specularIntensity": 1.0,
+    "rotationY": 0,
+    "surfaceColorMap": "",
+    "aoMap": "",
+    "bakedReflectionMap": "../textures/gold_sf.webp",
+    "bakedIntensity": 0.9,
+    "bakedToneMapped": false,
+    "reflectionMap": "../textures/chrome.jpg"
+  }
+}
+

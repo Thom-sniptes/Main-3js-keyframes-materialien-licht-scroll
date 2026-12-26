@@ -1,0 +1,14 @@
+{
+  "groupRotation": {
+    "enabled": true,
+    "axis": "y",
+    "start": 0,
+    "end": 360
+  },
+  "objectAnimation": {
+    "mode": "scroll",
+    "start": 0,
+    "end": 1,
+    "speed": 1
+  }
+}
